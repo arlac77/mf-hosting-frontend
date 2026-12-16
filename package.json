@@ -25,7 +25,7 @@
   ],
   "license": "0BSD",
   "devDependencies": {
-    "@semantic-release/commit-analyzer": "^13.0.0",
+    "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.0",
     "@semantic-release/github": "^13.0.0",
     "@semantic-release/release-notes-generator": "^14.1.0",
